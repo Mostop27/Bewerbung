@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bewerbung – Dein Name</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1502877338535-766e1452684a') no-repeat center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.5rem;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #b71c1c;
+      margin-bottom: 20px;
+    }
+    .cv, .projects {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .card {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    form input, form textarea, form button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background: #b71c1c;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    form button:hover {
+      background: #8e0000;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Max Mustermann</h1>
+    <p>Bewerbung in der Automobilbranche</p>
+  </header>
+
+  <section id="about">
+    <h2>Über mich</h2>
+    <p>Ich bin ein engagierter Fachmann mit Leidenschaft für die Automobilbranche. Mit meiner Erfahrung in [Bereich einsetzen, z. B. Produktion, Entwicklung, Vertrieb] möchte ich innovative Lösungen vorantreiben und Unternehmen aktiv unterstützen.</p>
+  </section>
+
+  <section id="cv">
+    <h2>Lebenslauf</h2>
+    <div class="cv">
+      <div class="card">
+        <h3>Berufserfahrung</h3>
+        <p><strong>2020 – heute</strong><br>Position bei Unternehmen XY</p>
+        <p><strong>2015 – 2020</strong><br>Position bei Unternehmen Z</p>
+      </div>
+      <div class="card">
+        <h3>Ausbildung</h3>
+        <p><strong>2012 – 2015</strong><br>Ausbildung / Studium in Fachrichtung</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projekte & Erfahrungen</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Projekt 1</h3>
+        <p>Kurze Beschreibung deiner Tätigkeit.</p>
+      </div>
+      <div class="card">
+        <h3>Projekt 2</h3>
+        <p>Kurze Beschreibung deiner Tätigkeit.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Kontakt</h2>
+    <form>
+      <input type="text" name="name" placeholder="Ihr Name" required>
+      <input type="email" name="email" placeholder="Ihre E-Mail" required>
+      <textarea name="message" rows="5" placeholder="Ihre Nachricht" required></textarea>
+      <button type="submit">Nachricht senden</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Max Mustermann – Alle Rechte vorbehalten</p>
+  </footer>
+</body>
+</html>
